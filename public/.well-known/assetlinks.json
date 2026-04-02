@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.perfectbody",
+      "sha256_cert_fingerprints": [
+        "03:A5:5D:6A:65:33:57:45:F7:85:77:A9:D4:62:C0:82:BE:82:4F:B7:FC:24:8A:15:16:DD:19:DB:23:17:E9:F2"
+      ]
+    }
+  }
+]
