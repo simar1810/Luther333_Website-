@@ -6,9 +6,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.wellnessz.perfectbody",
+      "package_name": "com.wellnessz.luther",
       "sha256_cert_fingerprints": [
-        "03:A5:5D:6A:65:33:57:45:F7:85:77:A9:D4:62:C0:82:BE:82:4F:B7:FC:24:8A:15:16:DD:19:DB:23:17:E9:F2"
+        "D4:DC:C6:13:31:DF:2A:AC:74:EE:80:0C:BC:E7:45:5F:0A:AB:FC:FC:03:81:90:A6:B1:38:BB:5D:60:AA:EE:5D"
       ]
     }
   }
